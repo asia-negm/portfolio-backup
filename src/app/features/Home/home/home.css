@@ -8,16 +8,51 @@
   overflow: hidden;
 }
 
-.puzzle-board {
+.puzzle-piece {
   position: relative;
-  width: 100%;
-  height: 100%;
-  max-width: 1400px;
+  width: calc(100% - 32px);
+  height: calc(100% - 32px);
   background-color: var(--charcoal);
   border: 2px solid var(--gold);
-  border-radius: 30px;
-  color: var(--paper);
-  overflow: hidden;
+}
+
+/* Circular tab on the right */
+
+.puzzle-piece::before {
+  content: "";
+  position: absolute;
+  width: 30%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: var(--charcoal);
+
+  right: -12.5%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1gi;
+}
+
+.puzzle-piece::after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: var(--charcoal);
+
+  bottom: -12.5%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 0;
+
+}
+
+.main-nav,
+.hero-content,
+.puzzle-decoration {
+  position: relative;
+  z-index: 1;
 }
 
 .main-nav {
@@ -66,6 +101,9 @@
   font-size: 90px;
   font-weight: 500;
   margin: 20px 0;
+   position: relative;
+  z-index: 3;
+  color: var(--paper);
 }
 
 .hero-content h2 {
