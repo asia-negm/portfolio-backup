@@ -1,0 +1,34 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Black star with gold outline -->
+  <path
+    d="M50 5 L63 34 L95 38 L71 59 L78 91 L50 75 L22 91 L29 59 L5 38 L37 34 Z"
+    fill="#211F1D"
+    stroke="#B99A62"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Black puzzle piece with gold outline -->
+  <path
+    d="M39 36
+       H45
+       C45 29 55 29 55 36
+       H63
+       V44
+       C70 44 70 55 63 55
+       V64
+       H54
+       C54 57 44 57 44 64
+       H36
+       V55
+       H41
+       C48 55 48 45 41 45
+       H36
+       V36 Z"
+    fill="#211F1D"
+    stroke="#B99A62"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+</svg>

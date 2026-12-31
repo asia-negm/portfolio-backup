@@ -133,10 +133,18 @@
   text-decoration: none;
   font-size: 13px;
 }
+.puzzle-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
 
 .puzzle-decoration .star {
   position: absolute;
+  display: block;
   color: var(--gold);
+  line-height: 1;
 }
 
 .star-one {
