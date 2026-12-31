@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { TimelineLite, Back, Power1 } from 'gsap'
+
 
 @Component({
   imports: [RouterLink ,RouterLinkActive],
